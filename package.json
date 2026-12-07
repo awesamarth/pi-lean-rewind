@@ -1,0 +1,13 @@
+{
+  "name": "pi-lean-rewind",
+  "version": "0.1.0",
+  "description": "File rewind for Pi's own /tree (double Escape): go back to an earlier message and get the files as they were there. No tools, no prompt cost, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Samarth Saxena",
+  "repository": { "type": "git", "url": "git+https://github.com/awesamarth/pi-lean-rewind.git" },
+  "keywords": ["pi-package", "pi", "pi-extension", "extension", "rewind", "checkpoint", "undo"],
+  "pi": { "extensions": ["./src/index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "files": ["src", "README.md", "LICENSE"]
+}
