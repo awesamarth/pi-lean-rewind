@@ -5,9 +5,31 @@
   "type": "module",
   "license": "MIT",
   "author": "Samarth Saxena",
-  "repository": { "type": "git", "url": "git+https://github.com/awesamarth/pi-lean-rewind.git" },
-  "keywords": ["pi-package", "pi", "pi-extension", "extension", "rewind", "checkpoint", "undo"],
-  "pi": { "extensions": ["./src/index.ts"] },
-  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
-  "files": ["src", "README.md", "LICENSE"]
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awesamarth/pi-lean-rewind.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "extension",
+    "rewind",
+    "checkpoint",
+    "undo"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }
